@@ -1,5 +1,7 @@
-# Vector Subset Sum Atlas
+# AI Vector Benchmark
 
+
+[Testing and scoring guide](https://saipok-chuk.github.io/c53-vector-subset-sums/guide.html) · [中文测试与评分指南](https://saipok-chuk.github.io/c53-vector-subset-sums/guide-zh.html)
 [Browse the atlas](https://saipok-chuk.github.io/c53-vector-subset-sums/) · [Read the C(5,3) paper](paper/C53.pdf) · [Discuss the general problem](https://github.com/Saipok-Chuk/c53-vector-subset-sums/issues/1) · [Submit a benchmark run](https://saipok-chuk.github.io/c53-vector-subset-sums/#submit)
 
 For \(m\) vectors in \(\mathbb R^n\) whose lengths sum to one, how small can their largest subset sum be? This repository presents **C(5,3)** and opens discussion of the general family. The [literature map](https://saipok-chuk.github.io/c53-vector-subset-sums/#literature) separates exact results, bounds and asymptotics. An unlisted case is not a claim that the case is open.
