@@ -17,12 +17,18 @@ $('largest').onclick=()=>select(largestMask);$('reset').onclick=()=>{$('yaw').va
 for(const id of ['yaw','pitch'])$(id).addEventListener('input',draw);
 let drag=null;svg.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY,+$('yaw').value,+$('pitch').value];svg.setPointerCapture(e.pointerId)});svg.addEventListener('pointermove',e=>{if(!drag)return;const angle=drag[2]+.5*(e.clientX-drag[0]);$('yaw').value=((angle+180)%360+360)%360-180;$('pitch').value=Math.max(-89,Math.min(89,drag[3]+.5*(e.clientY-drag[1])));draw()});for(const x of ['pointerup','pointercancel','lostpointercapture'])svg.addEventListener(x,()=>drag=null);
 select(1);
-$('submission').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.currentTarget), g=k=>(f.get(k)||'').trim();if(!g('solver')||!g('summary'))return;
- const markup=['### Case','C5,3 (public reproduction)', '','### Solver and run','- Solver: '+g('solver'),'- Claimed score: '+g('score')+'/1000 (pending review)','- Prior solution access: '+g('access'),'- Scoring protocol: atlas-v1.0','- Active time / tokens: '+(g('runtime')||'not reported'),'- Declared time budget: '+(g('budget')||'not reported'),'- Tools / external access: '+(g('tools')||'not reported'),'- Public evidence: '+(g('evidence')||'attach separately'),'','### What the run established',g('summary')].join('\n');
- const url=new URL('https://github.com/Saipok-Chuk/c53-vector-subset-sums/issues/new'); url.searchParams.set('title','C5,3 result submission');url.searchParams.set('body',markup);
+const taskBank = {"c53": ["C5,3", "Public reference available"], "c73": ["C7,3", "No reference solution posted by the Atlas"], "c84": ["C8,4", "No reference solution posted by the Atlas"], "cube53": ["Cube C5,3", "No reference solution posted by the Atlas"], "cross53": ["Octahedron C5,3", "No reference solution posted by the Atlas"]};
+const picker=$('case-picker'), requested=new URLSearchParams(window.location.search).get('case');
+const hasTask=k=>Object.hasOwn(taskBank,k);
+if(hasTask(requested))picker.value=requested;
+function renderTask(){const task=taskBank[picker.value];$('case-note').textContent=task?task[1]+'. Review status: pending until approved.':'Select a task from the bank.'}
+picker.addEventListener('change',()=>{$('draft').hidden=true;renderTask()});renderTask();
+$('submission').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.currentTarget), g=k=>(f.get(k)||'').trim();const key=g('task');if(!hasTask(key)||!g('solver')||!g('summary'))return;
+ const markup=['### Case',taskBank[key][0]+' ['+key+']', '- Reference status: '+taskBank[key][1], '','### Solver and run','- Solver: '+g('solver'),'- Claimed score: '+g('score')+'/1000 (pending review)','- Prior solution access: '+g('access'),'- Scoring protocol: atlas-v1.0','- Active time / tokens: '+(g('runtime')||'not reported'),'- Declared time budget: '+(g('budget')||'not reported'),'- Tools / external access: '+(g('tools')||'not reported'),'- Public evidence: '+(g('evidence')||'attach separately'),'','### What the run established',g('summary')].join('\n');
+ const url=new URL('https://github.com/Saipok-Chuk/c53-vector-subset-sums/issues/new'); url.searchParams.set('title',taskBank[key][0]+' result submission');url.searchParams.set('body',markup);
  const filled=url.href.length<=7600;
  if(!filled)url.searchParams.delete('body');
  $('issue').href=url.href;$('markdown').value=markup;$('draft').hidden=false;$('draftstatus').textContent=filled?'Draft ready. Review it before opening GitHub.':'Draft is too long to prefill. Copy the Markdown into the new GitHub Issue.';
  $('draftstatus').tabIndex=-1;$('draftstatus').focus();
 });
-$('save').onclick=()=>{const href=URL.createObjectURL(new Blob([$('markdown').value],{type:'text/markdown'})),a=document.createElement('a');a.href=href;a.download='C53-submission.md';a.click();setTimeout(()=>URL.revokeObjectURL(href),1000)};
+$('save').onclick=()=>{const href=URL.createObjectURL(new Blob([$('markdown').value],{type:'text/markdown'})),a=document.createElement('a');a.href=href;a.download=(hasTask(picker.value)?picker.value:'atlas')+'-submission.md';a.click();setTimeout(()=>URL.revokeObjectURL(href),1000)};
