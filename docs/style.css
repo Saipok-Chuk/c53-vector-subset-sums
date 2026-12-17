@@ -2,3 +2,5 @@
 .known{color:#b7caff}
 
 .reference{margin-top:18px;border:1px solid var(--line);border-radius:12px;padding:17px}.reference summary{cursor:pointer;color:var(--accent);font-weight:650}.reference[open] summary{margin-bottom:18px}.prompttext{line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere;background:#151d33;padding:22px;border:1px solid var(--line);border-radius:12px;font-family:inherit}
+
+.lang{white-space:nowrap;color:var(--muted)}.lang [aria-current]{font-weight:700;color:#eef3ff}.reading-page{max-width:860px}.reading-page section{padding:36px 0}.reading-page h2{font-size:clamp(1.5rem,4.5vw,2.8rem)}[lang="zh-Hans"] h1,[lang="zh-Hans"] h2{letter-spacing:0}
