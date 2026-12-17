@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>C5,3 · Problem statement only</title><link rel="stylesheet" href="style.css"><main><section><p class="kicker">VECTOR SUBSET SUM ATLAS / TASK ONLY</p><h1>C5,3</h1><p>This page contains no reference solution or hints.</p><div class="actions"><button id="copy" class="primary" type="button">Copy problem statement</button><a class="button" href="./C53-task.md" download>Download Markdown</a></div><p id="copy-message" role="status"></p><pre id="prompt" class="prompttext">Let v_0,...,v_4 be arbitrary vectors in Euclidean R^3 with sum of lengths 1.
+Define P(v) = max over S ⊆ {0,1,2,3,4} of ||Σ_{i in S} v_i||_2.
+
+## Stage 1 (500 points)
+Determine the exact minimum of P(v), give an exact tuple attaining it,
+and prove the lower bound for every admissible tuple. Do not assume that
+the vectors sum to zero or span R^3 without justification.
+
+## Stage 2 (1,000 points total)
+In addition, classify all minimizing tuples and prove the converse.
+State the precise symmetries (and do not identify independent sign flips
+with a single common orthogonal transformation).
+
+Give a rigorous analytic proof. A decimal or numerical search alone is insufficient.</pre></section></main><script>
+document.getElementById('copy').addEventListener('click',async()=>{const p=document.getElementById('prompt'),m=document.getElementById('copy-message');try{await navigator.clipboard.writeText(p.textContent);m.textContent='Problem statement copied.'}catch{const r=document.createRange();r.selectNodeContents(p);const s=window.getSelection();s.removeAllRanges();s.addRange(r);m.textContent='Statement selected. Press Control+C or Command+C.'}});
+</script></html>
