@@ -1,0 +1,318 @@
+{
+  "local_imports": {
+    "C53Lemma13Circle": [
+      "C53Lemma13Order",
+      "C53ActualGraphFrames"
+    ],
+    "C53RadialEndpoint": [
+      "C53OrderedCurve"
+    ],
+    "C53ForkScalarBridge": [
+      "C53ForkClosure"
+    ],
+    "C53GraphLift": [
+      "C53KernelClosure"
+    ],
+    "C53TriangleStress": [
+      "C53SingletonStress",
+      "C53GraphEndgame"
+    ],
+    "C53ForbiddenGraphs": [
+      "C53ActualGram",
+      "C53Stress"
+    ],
+    "C53RadialClosure": [
+      "C53RadialEndpoint"
+    ],
+    "C53FeasibleFamily": [
+      "C53Target",
+      "C53Slack"
+    ],
+    "C53Lemma17Stress": [
+      "C53TriangleStress",
+      "C53ActualGraphFrames"
+    ],
+    "C53Reduction": [
+      "C53"
+    ],
+    "C53StressInputs": [
+      "C53KKTGram",
+      "C53SlackStrict",
+      "C53Existence"
+    ],
+    "C53Gram": [
+      "C53Slack"
+    ],
+    "C53OrbitReconstruction": [
+      "C53Normalize",
+      "C53MirrorGeometry"
+    ],
+    "C53Lemma16End": [
+      "C53Lemma16Stress",
+      "C53Lemma15Stationarity",
+      "C53Lemma13Circle"
+    ],
+    "C53CrossAlgebra": [
+      "C53Scalar"
+    ],
+    "C53UnitSingletons": [
+      "C53FeasibleFamily"
+    ],
+    "C53SlackStrict": [
+      "C53Gram"
+    ],
+    "C53ExactGraphInputs": [
+      "C53GraphLift",
+      "C53GraphGeometry"
+    ],
+    "C53Lemma5": [
+      "C53CrossRealization",
+      "C53ActualGraphFrames",
+      "C53Nondegenerate",
+      "C53FeasibleFamily"
+    ],
+    "C53Lemma15Stationarity": [
+      "C53ActualGraphFrames",
+      "C53SingletonStress"
+    ],
+    "C53Scalar": [
+      "C53"
+    ],
+    "C53Lemma15Scalar": [
+      "C53Lemma15Stationarity",
+      "C53TriangleStress"
+    ],
+    "C53Tangent": [],
+    "C53FinalBridge": [
+      "C53Normalize",
+      "C53Nondegenerate",
+      "C53Calculus"
+    ],
+    "C53Lemma15End": [
+      "C53Lemma15Scalar"
+    ],
+    "C53GraphGeometry": [
+      "C53Arithmetic",
+      "C53Tangent"
+    ],
+    "C53Lemma17End": [
+      "C53Lemma17Strict",
+      "C53GraphEndgame"
+    ],
+    "C53Target": [
+      "C53Existence",
+      "C53Scalar"
+    ],
+    "C53GraphArcs": [
+      "C53MirrorGeometry"
+    ],
+    "C53Calculus": [
+      "C53Scalar"
+    ],
+    "C53PathOrder": [
+      "C53ExactGraphInputs"
+    ],
+    "C53Lemma17Strict": [
+      "C53Lemma17Circle"
+    ],
+    "C53Existence": [
+      "C53Reduction"
+    ],
+    "C53Extended": [
+      "C53Project",
+      "C53Reduction",
+      "C53Scalar",
+      "C53Graphs",
+      "C53Stress",
+      "C53Slack",
+      "C53Existence",
+      "C53Target",
+      "C53Calculus",
+      "C53CrossAlgebra",
+      "C53Gram",
+      "C53Alternatives",
+      "C53Tangent",
+      "C53Radial",
+      "C53GraphGeometry",
+      "C53Diagonal",
+      "C53SecondOrder",
+      "C53KKT",
+      "C53StressEnergy",
+      "C53OrderedCurve",
+      "C53RankBridge",
+      "C53GramBridge",
+      "C53KKTGram",
+      "C53MirrorGeometry",
+      "C53GraphArcs",
+      "C53ForkClosure",
+      "C53RadialEndpoint",
+      "C53GraphEndgame",
+      "C53SlackStrict",
+      "C53StressInputs",
+      "C53ActualGram",
+      "C53FeasibleFamily",
+      "C53ForbiddenGraphs",
+      "C53Normalize",
+      "C53Nondegenerate",
+      "C53PlaneRank",
+      "C53FinalBridge",
+      "C53KernelClosure",
+      "C53GraphLift",
+      "C53RadialClosure",
+      "C53UnitSingletons",
+      "C53OrbitReconstruction",
+      "C53CrossRealization",
+      "C53ExactGraphInputs",
+      "C53ActualGraphFrames",
+      "C53SingletonStress",
+      "C53PathOrder",
+      "C53ForkScalarBridge",
+      "C53ForkExclusion",
+      "C53TriangleStress",
+      "C53CrossForward"
+    ],
+    "C53Diagonal": [
+      "C53Calculus"
+    ],
+    "C53Lemma13Order": [
+      "C53PathOrder",
+      "C53SingletonStress"
+    ],
+    "C53KKTGram": [
+      "C53KKT",
+      "C53StressEnergy",
+      "C53RankBridge"
+    ],
+    "C53Lemma13Strict": [
+      "C53Lemma13Circle"
+    ],
+    "C53Normalize": [
+      "C53Target",
+      "C53FeasibleFamily",
+      "C53Calculus"
+    ],
+    "C53KernelClosure": [
+      "C53ActualGram",
+      "C53PlaneRank",
+      "C53ForbiddenGraphs"
+    ],
+    "C53SingletonStress": [
+      "C53ExactGraphInputs"
+    ],
+    "C53Radial": [
+      "C53CrossAlgebra"
+    ],
+    "C53PlaneRank": [
+      "C53Nondegenerate"
+    ],
+    "C53MirrorGeometry": [
+      "C53GraphGeometry",
+      "C53CrossAlgebra"
+    ],
+    "C53ForkExclusion": [
+      "C53ActualGraphFrames",
+      "C53SingletonStress",
+      "C53ForkScalarBridge"
+    ],
+    "C53Alternatives": [],
+    "C53StressEnergy": [
+      "C53Tangent"
+    ],
+    "C53OrderedCurve": [
+      "C53Radial"
+    ],
+    "C53GramBridge": [
+      "C53RankBridge",
+      "C53StressEnergy"
+    ],
+    "C53Slack": [
+      "C53Reduction",
+      "C53Scalar"
+    ],
+    "C53Arithmetic": [],
+    "C53CrossForward": [
+      "C53CrossRealization",
+      "C53ActualGraphFrames"
+    ],
+    "C53RankBridge": [
+      "C53Tangent",
+      "C53Gram"
+    ],
+    "C53Graphs": [],
+    "C53GraphEndgame": [
+      "C53ForkClosure",
+      "C53GraphArcs"
+    ],
+    "C53KKT": [
+      "C53SecondOrder",
+      "C53Reduction"
+    ],
+    "C53ActualGram": [
+      "C53StressInputs",
+      "C53GramBridge"
+    ],
+    "C53Lemma17Circle": [
+      "C53Lemma17Stress",
+      "C53Lemma13Circle"
+    ],
+    "C53Stress": [
+      "C53Scalar"
+    ],
+    "C53ActualGraphFrames": [
+      "C53ExactGraphInputs",
+      "C53GraphArcs",
+      "C53MirrorGeometry"
+    ],
+    "C53Final": [
+      "C53Lemma5",
+      "C53Lemma18",
+      "C53RadialClosure",
+      "C53Diagonal",
+      "C53OrbitReconstruction",
+      "C53FinalBridge"
+    ],
+    "C53SecondOrder": [
+      "C53Alternatives"
+    ],
+    "C53Nondegenerate": [
+      "C53Normalize",
+      "C53SlackStrict"
+    ],
+    "C53ForkClosure": [
+      "C53GraphGeometry"
+    ],
+    "C53": [],
+    "C53CrossRealization": [
+      "C53MirrorGeometry",
+      "C53RadialClosure",
+      "C53GraphLift",
+      "C53FeasibleFamily"
+    ],
+    "C53Project": [
+      "C53",
+      "C53Arithmetic"
+    ],
+    "C53Audit": [
+      "C53Extended",
+      "C53Final"
+    ],
+    "C53Lemma18": [
+      "C53GraphLift",
+      "C53Lemma13End",
+      "C53ForkExclusion",
+      "C53Lemma15End",
+      "C53Lemma16End",
+      "C53Lemma17End"
+    ],
+    "C53Lemma16Stress": [
+      "C53TriangleStress",
+      "C53ActualGraphFrames"
+    ],
+    "C53Lemma13End": [
+      "C53Lemma13Strict",
+      "C53GraphEndgame"
+    ]
+  },
+  "final_transitive_module_count_including_final": 65,
+  "audit_transitive_module_count_including_audit": 71
+}

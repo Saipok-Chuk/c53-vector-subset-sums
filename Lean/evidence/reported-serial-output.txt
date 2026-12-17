@@ -1,0 +1,9 @@
+Excerpt supplied by the project owner on 2026-12-17 (complete log not supplied; terminal prompt omitted):
+
+'C53Lemma16End.exclude_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Lemma17End.exclude_bull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Lemma18.global_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Final.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Final.global_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Final.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+C53 serial verification: PASS

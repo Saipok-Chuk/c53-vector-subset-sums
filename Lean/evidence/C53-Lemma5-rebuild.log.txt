@@ -1,0 +1,83 @@
+C53Lemma5.lean:22:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C53Lemma5.lean:22:59: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Lemma5.lean:240:98: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C53Lemma5.lean:241:102: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C53Lemma5.lean:242:102: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C53Lemma5.lean:270:56: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C53Lemma5.lean:273:64: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C53Lemma5.lean:274:64: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C53Lemma5.lean:275:64: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C53Lemma5.lean:144:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C53Lemma5.lean:144:27: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Lemma5.lean:240:94: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Lemma5.lean:240:98: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Lemma5.lean:241:98: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Lemma5.lean:241:102: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Lemma5.lean:242:98: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Lemma5.lean:242:102: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Lemma5.lean:270:52: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Lemma5.lean:270:56: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Lemma5.lean:273:60: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Lemma5.lean:273:64: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Lemma5.lean:274:60: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Lemma5.lean:274:64: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Lemma5.lean:275:60: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Lemma5.lean:275:64: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'C53Lemma5.ordered_forward_above_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Lemma5.family_in_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Lemma5.cross_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Lemma5.relabel_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Lemma5.sort_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Lemma5.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Lemma5.converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53OrderedCurve.full_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]

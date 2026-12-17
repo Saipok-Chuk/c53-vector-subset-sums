@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+# Run in the extracted release directory. Never deletes existing artifacts.
+set -euo pipefail
+cd "$(dirname "$0")"
+if command -v shasum >/dev/null 2>&1; then
+  shasum -a 256 -c SOURCE-SHA256.txt > source-check.log
+elif command -v sha256sum >/dev/null 2>&1; then
+  sha256sum -c SOURCE-SHA256.txt > source-check.log
+else
+  echo 'No SHA-256 checksum utility found.' >&2
+  exit 1
+fi
+lake --version
+if lake build C53Extended > build.log 2>&1; then
+  echo 'Lake build exit code: 0'
+else
+  rc=$?; echo "Lake build exit code: $rc"; grep -n -E 'error:|failed' build.log | tail -30 || true; exit "$rc"
+fi
+if lake env lean C53Audit.lean > audit.log 2>&1; then
+  echo 'Lean audit exit code: 0'
+else
+  rc=$?; echo "Lean audit exit code: $rc"; tail -60 audit.log; exit "$rc"
+fi
+if grep -n -E 'error:|sorryAx' audit.log; then
+  echo 'Audit rejected' >&2; exit 1
+fi
+grep -F "'C53Lemma5.forward' depends on axioms: [propext, Classical.choice, Quot.sound]" audit.log >/dev/null || { echo "Missing or unexpected audit: C53Lemma5.forward" >&2; exit 1; }
+grep -F "'C53Lemma5.converse' depends on axioms: [propext, Classical.choice, Quot.sound]" audit.log >/dev/null || { echo "Missing or unexpected audit: C53Lemma5.converse" >&2; exit 1; }
+grep -F "'C53RadialClosure.scalar_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]" audit.log >/dev/null || { echo "Missing or unexpected audit: C53RadialClosure.scalar_saturation" >&2; exit 1; }
+grep -F "'C53Diagonal.comparison_from_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]" audit.log >/dev/null || { echo "Missing or unexpected audit: C53Diagonal.comparison_from_scalar" >&2; exit 1; }
+grep -F "'C53OrbitReconstruction.reconstruct_Y' depends on axioms: [propext, Classical.choice, Quot.sound]" audit.log >/dev/null || { echo "Missing or unexpected audit: C53OrbitReconstruction.reconstruct_Y" >&2; exit 1; }
+grep -F "'C53Calculus.unique_scalar_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]" audit.log >/dev/null || { echo "Missing or unexpected audit: C53Calculus.unique_scalar_maximum" >&2; exit 1; }
+grep -F "'C53GraphLift.classify_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]" audit.log >/dev/null || { echo "Missing or unexpected audit: C53GraphLift.classify_maximum" >&2; exit 1; }
+grep -F "'C53Lemma13End.exclude_path' depends on axioms: [propext, Classical.choice, Quot.sound]" audit.log >/dev/null || { echo "Missing or unexpected audit: C53Lemma13End.exclude_path" >&2; exit 1; }
+grep -F "'C53ForkExclusion.exclude_fork' depends on axioms: [propext, Classical.choice, Quot.sound]" audit.log >/dev/null || { echo "Missing or unexpected audit: C53ForkExclusion.exclude_fork" >&2; exit 1; }
+grep -F "'C53Lemma15End.exclude_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]" audit.log >/dev/null || { echo "Missing or unexpected audit: C53Lemma15End.exclude_leaves" >&2; exit 1; }
+grep -F "'C53Lemma16End.exclude_tail' depends on axioms: [propext, Classical.choice, Quot.sound]" audit.log >/dev/null || { echo "Missing or unexpected audit: C53Lemma16End.exclude_tail" >&2; exit 1; }
+grep -F "'C53Lemma17End.exclude_bull' depends on axioms: [propext, Classical.choice, Quot.sound]" audit.log >/dev/null || { echo "Missing or unexpected audit: C53Lemma17End.exclude_bull" >&2; exit 1; }
+grep -F "'C53Lemma18.global_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]" audit.log >/dev/null || { echo "Missing or unexpected audit: C53Lemma18.global_coverage" >&2; exit 1; }
+grep -F "'C53Final.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]" audit.log >/dev/null || { echo "Missing or unexpected audit: C53Final.theorem1" >&2; exit 1; }
+grep -F "'C53Final.global_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]" audit.log >/dev/null || { echo "Missing or unexpected audit: C53Final.global_orbit" >&2; exit 1; }
+grep -F "'C53Final.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]" audit.log >/dev/null || { echo "Missing or unexpected audit: C53Final.theorem2" >&2; exit 1; }
+grep -F 'depends on axioms:' audit.log
+echo 'C53 release verification: PASS'

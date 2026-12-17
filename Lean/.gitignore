@@ -1,0 +1,14 @@
+.lake/
+*.olean
+*.ilean
+*.c
+*.o
+*.trace
+build.log
+audit.log
+source-check.log
+.DS_Store
+
+# Serial verification artifacts
+.c53-serial.*/
+*.log

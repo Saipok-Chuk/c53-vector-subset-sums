@@ -1,0 +1,17 @@
+name = "C53Project"
+version = "0.1.0"
+defaultTargets = ["C53Extended"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.0"
+
+[[lean_lib]]
+name = "C53Project"
+roots = ["C53Project", "C53", "C53Arithmetic"]
+
+# Complete extended proof, including the final unconditional specification.
+[[lean_lib]]
+name = "C53Extended"
+roots = ["C53Extended", "C53Reduction", "C53Scalar", "C53Graphs", "C53Stress", "C53Slack", "C53Existence", "C53Target", "C53Calculus", "C53CrossAlgebra", "C53Gram", "C53Alternatives", "C53Tangent", "C53Radial", "C53GraphGeometry", "C53Diagonal", "C53SecondOrder", "C53KKT", "C53StressEnergy", "C53OrderedCurve", "C53RankBridge", "C53GramBridge", "C53KKTGram", "C53MirrorGeometry", "C53GraphArcs", "C53ForkClosure", "C53RadialEndpoint", "C53GraphEndgame", "C53SlackStrict", "C53StressInputs", "C53ActualGram", "C53FeasibleFamily", "C53ForbiddenGraphs", "C53Normalize", "C53Nondegenerate", "C53PlaneRank", "C53FinalBridge", "C53KernelClosure", "C53GraphLift", "C53RadialClosure", "C53UnitSingletons", "C53OrbitReconstruction", "C53CrossRealization", "C53ExactGraphInputs", "C53ActualGraphFrames", "C53SingletonStress", "C53PathOrder", "C53ForkScalarBridge", "C53ForkExclusion", "C53TriangleStress", "C53CrossForward", "C53Final", "C53Lemma13Circle", "C53Lemma13End", "C53Lemma13Order", "C53Lemma13Strict", "C53Lemma15End", "C53Lemma15Scalar", "C53Lemma15Stationarity", "C53Lemma16End", "C53Lemma16Stress", "C53Lemma17Circle", "C53Lemma17End", "C53Lemma17Stress", "C53Lemma17Strict", "C53Lemma18", "C53Lemma5", "C53Audit"]

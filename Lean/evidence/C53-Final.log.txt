@@ -1,0 +1,98 @@
+C53Final.lean:80:35: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C53Final.lean:112:60: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C53Final.lean:114:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C53Final.lean:44:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C53Final.lean:59:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C53Final.lean:44:26: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Final.lean:59:26: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Final.lean:80:31: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Final.lean:80:35: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Final.lean:112:56: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Final.lean:112:60: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Final.lean:114:46: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Final.lean:114:50: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Final.lean:180:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C53Final.lean:181:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C53Final.lean:182:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C53Final.lean:183:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C53Final.lean:184:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C53Final.lean:185:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C53Final.lean:180:50: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Final.lean:181:50: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Final.lean:182:50: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Final.lean:183:50: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Final.lean:184:50: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C53Final.lean:185:50: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+def C53Target.FullSharpSpec : Prop :=
+∃ r,
+  2 / 5 < r ∧
+    r < 1 / 2 ∧
+      (∀ (s : ℝ), 0 ≤ s → s ≤ 1 → C53Scalar.psi s ≤ C53Scalar.psi r) ∧
+        (∀ (s : ℝ), 0 ≤ s → s ≤ 1 → C53Scalar.psi s = C53Scalar.psi r → s = r) ∧
+          exactValue (1 / C53Scalar.psi r) ∧
+            ∀ (v : Tuple E3), normalizedMinimizer v ↔ ∃ Q π, ∀ (i : Fin 5), v i = (1 / C53Scalar.psi r) • Q (U r (π i))
+'C53Lemma5.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Lemma5.converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53RadialClosure.scalar_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Diagonal.comparison_from_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53OrbitReconstruction.reconstruct_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Calculus.unique_scalar_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Lemma18.global_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53FinalBridge.full_spec_of_global_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Final.saturated_substitution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Final.cross_maximum_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Final.orbit_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Final.cross_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Final.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Final.global_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C53Final.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
