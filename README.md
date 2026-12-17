@@ -1,8 +1,8 @@
 # Vector Subset Sum Atlas
 
-[Browse the atlas](https://vector-subset-sum-atlas.craftyspool40.chatgpt.site) · [Read the C(5,3) paper](paper/C53.pdf) · [Discuss the general problem](https://github.com/Saipok-Chuk/c53-vector-subset-sums/issues/1) · [Submit a benchmark run](https://vector-subset-sum-atlas.craftyspool40.chatgpt.site/#submit)
+[Browse the atlas](https://saipok-chuk.github.io/c53-vector-subset-sums/) · [Read the C(5,3) paper](paper/C53.pdf) · [Discuss the general problem](https://github.com/Saipok-Chuk/c53-vector-subset-sums/issues/1) · [Submit a benchmark run](https://saipok-chuk.github.io/c53-vector-subset-sums/#submit)
 
-For \(m\) vectors in \(\mathbb R^n\) whose lengths sum to one, how small can their largest subset sum be? This repository presents **C(5,3)** and opens discussion of the general family. An unlisted case in the atlas is not a claim that the case is open.
+For \(m\) vectors in \(\mathbb R^n\) whose lengths sum to one, how small can their largest subset sum be? This repository presents **C(5,3)** and opens discussion of the general family. The [literature map](https://saipok-chuk.github.io/c53-vector-subset-sums/#literature) separates exact results, bounds and asymptotics. An unlisted case is not a claim that the case is open.
 
 - **Explore:** rotate the C(5,3) extremizer and pick a subset of its vectors to see its sum.
 - **Discuss:** [Which parts of the proof extend?](https://github.com/Saipok-Chuk/c53-vector-subset-sums/issues/1) Short proofs, counterexamples and precise literature pointers are welcome.
